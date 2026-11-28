@@ -5,16 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alfotec Refrigeração | Qualidade e Confiança</title>
     <style>
-        :root { --primary: #004a99; --secondary: #ffffff; --gray: #f4f4f4; --text: #333; }
-        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; color: var(--text); }
-        header { background: var(--primary); color: var(--secondary); padding: 2rem; text-align: center; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; padding: 2rem; }
-        .gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
-        .contact-buttons { text-align: center; padding: 2rem; }
-        .btn { display: inline-block; padding: 12px 25px; margin: 0.5rem; text-decoration: none; border-radius: 5px; font-weight: bold; }
-        .btn-wa { background: #25D366; color: white; }
-        .btn-fb { background: #4267B2; color: white; }
-        footer { background: #333; color: white; text-align: center; padding: 1rem; }
+        :root {
+            --primary: #004a99; /* Azul Royal */
+            --secondary: #ffffff; /* Branco */
+            --gray: #e0e0e0; /* Cinza */
+            --dark: #333333;
+        }
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; color: var(--dark); line-height: 1.6; }
+        header { background: var(--primary); color: var(--secondary); padding: 3rem 1rem; text-align: center; }
+        .hero { padding: 4rem 1rem; text-align: center; background: var(--gray); }
+        .container { padding: 2rem; max-width: 900px; margin: auto; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 2rem 0; }
+        .gallery img { width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .contact-btns { display: flex; gap: 10px; justify-content: center; margin-top: 2rem; }
+        .btn { display: inline-block; padding: 12px 24px; background: var(--primary); color: white; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        .btn-fb { background: #1877f2; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; }
     </style>
 </head>
 <body>
@@ -22,15 +28,23 @@
         <h1>Alfotec Refrigeração</h1>
         <p>Expertise em Geladeiras e Soluções Térmicas</p>
     </header>
-    <section class="gallery">
-        <img src="https://images.unsplash.com/photo-1571175483880-50e18406733c?auto=format&fit=crop&w=500" alt="Geladeira 1">
-        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500" alt="Geladeira 2">
-        <img src="https://images.unsplash.com/photo-1583623025817-d180a2221d0a?auto=format&fit=crop&w=500" alt="Geladeira 3">
-    </section>
-    <div class="contact-buttons">
-        <a href="https://wa.me/SEUNUMERO" class="btn btn-wa">Falar com Consultor (WhatsApp)</a>
-        <a href="https://facebook.com/SEUPERFIL" class="btn btn-fb">Falar com Consultor (Facebook)</a>
+
+    <div class="container">
+        <h2>Nossos Trabalhos</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300" alt="Geladeira 1">
+            <img src="https://via.placeholder.com/300" alt="Geladeira 2">
+            <img src="https://via.placeholder.com/300" alt="Geladeira 3">
+        </div>
+
+        <div class="contact-btns">
+            <a href="https://wa.me/SEUNUMERO" class="btn">Falar no WhatsApp</a>
+            <a href="https://facebook.com/SEUPERFIL" class="btn btn-fb">Falar no Facebook</a>
+        </div>
     </div>
-    <footer><p>&copy; 2023 Alfotec Refrigeração</p></footer>
+
+    <footer>
+        <p>&copy; 2023 Alfotec Refrigeração - Qualidade que você confia.</p>
+    </footer>
 </body>
 </html>
