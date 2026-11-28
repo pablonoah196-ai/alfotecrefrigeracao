@@ -4,72 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alfotec Refrigeração | Excelência em Soluções Térmicas</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         :root {
             --primary: #004a99;
-            --secondary: #f4f7f6;
-            --accent: #2c3e50;
+            --secondary: #2c3e50;
+            --accent: #e74c3c;
+            --light: #f4f7f6;
             --white: #ffffff;
-            --text: #333;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); line-height: 1.6; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; background: var(--light); }
         header { background: var(--primary); color: var(--white); padding: 4rem 1rem; text-align: center; }
         .container { max-width: 1100px; margin: auto; padding: 2rem; }
-        h1, h2 { margin-bottom: 1rem; }
-        .section { padding: 3rem 0; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-        .card { background: var(--secondary); padding: 2rem; border-radius: 10px; transition: transform 0.3s; }
-        .card:hover { transform: translateY(-5px); }
-        .btn { display: inline-block; padding: 15px 30px; background: var(--primary); color: var(--white); text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 1rem; transition: background 0.3s; }
-        .btn:hover { background: #003366; }
-        .btn-whatsapp { background: #25d366; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
-        .gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
-        footer { background: var(--accent); color: var(--white); text-align: center; padding: 3rem; }
+        section { background: var(--white); margin-bottom: 2rem; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        h1, h2 { color: var(--secondary); margin-bottom: 1rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+        .btn-container { display: flex; gap: 15px; justify-content: center; margin-top: 2rem; }
+        .btn { padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; color: white; transition: 0.3s; }
+        .btn-wa { background: #25d366; }
+        .btn-fb { background: #1877f2; }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+        footer { text-align: center; padding: 2rem; background: var(--secondary); color: white; }
     </style>
 </head>
 <body>
     <header>
         <h1>Alfotec Refrigeração</h1>
-        <p>Soluções profissionais em refrigeração de alto padrão.</p>
+        <p>Excelência técnica e compromisso com o seu bem-estar.</p>
     </header>
 
     <div class="container">
-        <section class="section">
-            <h2>Sobre a Empresa</h2>
-            <p>Com anos de experiência, a Alfotec Refrigeração se destaca pela excelência técnica e compromisso com o cliente. Somos especialistas no reparo e manutenção de geladeiras e sistemas térmicos, garantindo durabilidade e eficiência máxima para seus equipamentos.</p>
-        </section>
-
-        <section class="section">
+        <section id="servicos">
             <h2>Nossos Serviços</h2>
-            <div class="grid">
-                <div class="card"><h3>Manutenção Preventiva</h3><p>Evite falhas inesperadas com nosso check-up técnico completo.</p></div>
-                <div class="card"><h3>Reparo Especializado</h3><p>Diagnóstico preciso para todos os tipos de geladeiras e freezers.</p></div>
-                <div class="card"><h3>Instalação Profissional</h3><p>Configuração técnica para garantir o máximo desempenho.</p></div>
-            </div>
+            <p>Especialistas em manutenção, instalação e reparo de sistemas de refrigeração industrial e residencial.</p>
         </section>
 
-        <section class="section">
+        <section id="galeria">
             <h2>Galeria de Projetos</h2>
             <div class="gallery">
-                <img src="https://images.unsplash.com/photo-1571175483880-77e1d4d03e91?auto=format&fit=crop&w=500&q=80" alt="Geladeira">
-                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500&q=80" alt="Serviço">
-                <img src="https://images.unsplash.com/photo-1556912173-3d706393a772?auto=format&fit=crop&w=500&q=80" alt="Reparo">
+                <img src="https://images.unsplash.com/photo-1571175483880-78e1c4740120?auto=format&fit=crop&w=500" alt="Refrigeração">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500" alt="Manutenção">
+                <img src="https://images.unsplash.com/photo-1596700547012-d04b31a896d8?auto=format&fit=crop&w=500" alt="Equipamento">
             </div>
         </section>
 
-        <section class="section">
-            <h2>Fale Conosco</h2>
-            <p>Estamos prontos para atender você com agilidade e transparência.</p>
-            <a href="https://wa.me/5511992495611" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Falar com um Consultor</a>
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <p>Fale com nossa equipe técnica especializada agora mesmo.</p>
+            <div class="btn-container">
+                <a href="https://wa.me/5511992495611" class="btn btn-wa">WhatsApp</a>
+                <a href="#" class="btn btn-fb">Facebook</a>
+            </div>
         </section>
     </div>
 
     <footer>
-        <p>&copy; 2023 Alfotec Refrigeração. Todos os direitos reservados.</p>
-        <p>Atendimento profissional de qualidade.</p>
+        <p>&copy; 2024 Alfotec Refrigeração | Qualidade que faz a diferença.</p>
     </footer>
 </body>
 </html>
